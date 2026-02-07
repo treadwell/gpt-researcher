@@ -228,6 +228,30 @@ GPT Researcher now includes Deep Research - an advanced recursive research workf
 
 > **Step 2** - Clone the '.env.example' file, add your API Keys to the cloned file and save the file as '.env'
 
+> **Optional** - Configure research/model settings in `.env` (examples below). These override defaults at runtime.
+
+```bash
+# Model selection
+FAST_LLM=openai:gpt-5-nano
+SMART_LLM=openai:gpt-5.2
+STRATEGIC_LLM=openai:gpt-5.2
+
+# Token limits
+FAST_TOKEN_LIMIT=32000
+SMART_TOKEN_LIMIT=32000
+STRATEGIC_TOKEN_LIMIT=32000
+SUMMARY_TOKEN_LIMIT=32000
+
+# Deep research tuning
+DEEP_RESEARCH_BREADTH=4
+DEEP_RESEARCH_DEPTH=2
+DEEP_RESEARCH_CONCURRENCY=4
+
+# Output sizing and reasoning
+TOTAL_WORDS=10000
+REASONING_EFFORT=high
+```
+
 > **Step 3** - Within the docker-compose file comment out services that you don't want to run with Docker.
 
 ```bash
